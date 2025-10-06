@@ -1,6 +1,5 @@
 {
-  "builds": [],
-  "routes": [
-    { "src": "/(.*)", "dest": "/index.html" }
+  "redirects": [
+    { "source": "/(.*)", "destination": "https://reliefhub.app/$1", "permanent": true }
   ]
 }
